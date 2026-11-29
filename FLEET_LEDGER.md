@@ -1,24 +1,23 @@
 # 🏛️ SWARM-100 Sovereign Fleet Telemetry Ledger
 
-* **Timestamp:** `2026-11-22 04:33 UTC`
-* **Public Fleet:** `33` total (`17` active · `16` archived)
-* **Merkle / SHA-256 Lineage (`O1`):** `f0650893f38780d82869204da749abd572b7d127e7680addc80058d93694948d`
+* **Timestamp:** `2026-11-29 00:12 UTC`
+* **Public Fleet:** `32` total (`16` active · `16` archived)
+* **Merkle / SHA-256 Lineage (`O1`):** `2105046c372d446315de24a0120beacf8ccc5f6510c634044ccabe687be110fa`
 
 | Repository | Status | Language | License | Last Push |
 | :--- | :--- | :--- | :--- | :--- |
-| [`BABYLON-60`](https://github.com/borjamoskv/BABYLON-60) | `ACTIVE` | Python | `NOASSERTION` | `2026-11-20` |
-| [`anvil-lang`](https://github.com/borjamoskv/anvil-lang) | `ACTIVE` | Rust | `MIT` | `2026-11-04` |
+| [`BABYLON-60`](https://github.com/borjamoskv/BABYLON-60) | `ACTIVE` | Python | `NOASSERTION` | `2026-11-25` |
+| [`anvil-lang`](https://github.com/borjamoskv/anvil-lang) | `ACTIVE` | Rust | `MIT` | `2026-11-25` |
 | [`axiom-0`](https://github.com/borjamoskv/axiom-0) | `ACTIVE` | Rust | `MIT` | `2026-11-13` |
 | [`babylon60-verification`](https://github.com/borjamoskv/babylon60-verification) | `ACTIVE` | Python | `NOASSERTION` | `2026-10-24` |
-| [`borjamoskv`](https://github.com/borjamoskv/borjamoskv) | `ACTIVE` | HTML | `NOASSERTION` | `2026-11-21` |
-| [`borjamoskv-site`](https://github.com/borjamoskv/borjamoskv-site) | `ACTIVE` | HTML | `NONE` | `2026-11-04` |
+| [`borjamoskv`](https://github.com/borjamoskv/borjamoskv) | `ACTIVE` | HTML | `NOASSERTION` | `2026-11-28` |
 | [`c5-rea`](https://github.com/borjamoskv/c5-rea) | `ACTIVE` | Python | `MIT` | `2026-11-13` |
 | [`c5-socint-extraction-suite`](https://github.com/borjamoskv/c5-socint-extraction-suite) | `ACTIVE` | Python | `MIT` | `2026-10-16` |
-| [`cortex-persist`](https://github.com/borjamoskv/cortex-persist) | `ACTIVE` | Python | `MIT` | `2026-11-18` |
-| [`escohotado-corpus`](https://github.com/borjamoskv/escohotado-corpus) | `ACTIVE` | Python | `MIT` | `2026-11-06` |
-| [`flstudio-mcp`](https://github.com/borjamoskv/flstudio-mcp) | `ACTIVE` | Python | `NOASSERTION` | `2026-11-18` |
+| [`cortex-persist`](https://github.com/borjamoskv/cortex-persist) | `ACTIVE` | Python | `MIT` | `2026-11-25` |
+| [`escohotado-corpus`](https://github.com/borjamoskv/escohotado-corpus) | `ACTIVE` | Python | `MIT` | `2026-11-26` |
+| [`flstudio-mcp`](https://github.com/borjamoskv/flstudio-mcp) | `ACTIVE` | Python | `NOASSERTION` | `2026-11-26` |
 | [`ibc-contracts`](https://github.com/borjamoskv/ibc-contracts) | `ACTIVE` | None | `Apache-2.0` | `2026-11-18` |
-| [`mac-maestro`](https://github.com/borjamoskv/mac-maestro) | `ACTIVE` | Python | `Apache-2.0` | `2026-10-28` |
+| [`mac-maestro`](https://github.com/borjamoskv/mac-maestro) | `ACTIVE` | Python | `Apache-2.0` | `2026-11-26` |
 | [`naroa.online`](https://github.com/borjamoskv/naroa.online) | `ACTIVE` | HTML | `NOASSERTION` | `2026-11-18` |
 | [`para-diana`](https://github.com/borjamoskv/para-diana) | `ACTIVE` | Python | `NOASSERTION` | `2026-10-16` |
 | [`teorema-robinson-moskv`](https://github.com/borjamoskv/teorema-robinson-moskv) | `ACTIVE` | Python | `NOASSERTION` | `2026-11-11` |
