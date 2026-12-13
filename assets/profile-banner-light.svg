@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Bakala de Troya by Borja Moskv</title>
+  <desc id="desc">The title sits beside a vinyl record. Five lit pads in a sixteen-step sequencer mark steps 1, 4, 7, 10 and 13.</desc>
+  <defs>
+    <path id="B" d="M0 0H44Q76 0 76 26Q76 43 61 48Q79 52 79 72Q79 100 46 100H0ZM27 21V39H42Q50 39 50 30Q50 21 41 21ZM27 59V79H43Q52 79 52 69Q52 59 42 59Z"/>
+    <path id="A" d="M0 100L28 0H62L90 100H62L58 83H31L27 100ZM36 62H53L45 25Z"/>
+    <path id="K" d="M0 0H27V36L52 0H84L50 44L85 100H52L32 65L27 72V100H0Z"/>
+    <path id="L" d="M0 0H27V77H65V100H0Z"/>
+    <path id="D" d="M0 0H36Q82 0 82 50Q82 100 36 100H0ZM27 23V77H35Q54 77 54 50Q54 23 35 23Z"/>
+    <path id="E" d="M0 0H68V22H27V39H63V60H27V78H69V100H0Z"/>
+    <path id="T" d="M0 0H78V24H53V100H25V24H0Z"/>
+    <path id="R" d="M0 0H42Q78 0 78 33Q78 54 61 62L82 100H51L34 67H27V100H0ZM27 22V46H40Q51 46 51 34Q51 22 40 22Z"/>
+    <path id="O" d="M0 50Q0 -2 43 -2Q86 -2 86 50Q86 102 43 102Q0 102 0 50ZM28 50Q28 79 43 79Q58 79 58 50Q58 21 43 21Q28 21 28 50Z"/>
+    <path id="Y" d="M0 0H30L45 36L60 0H89L58 63V100H31V63Z"/>
+    <ellipse id="cut" rx="217" ry="78"/>
+    <g id="band">
+      <use href="#cut" transform="rotate(0)"/>
+      <use href="#cut" transform="rotate(3.6)"/>
+      <use href="#cut" transform="rotate(7.2)"/>
+      <use href="#cut" transform="rotate(10.8)"/>
+      <use href="#cut" transform="rotate(14.4)"/>
+    </g>
+    <rect id="step" width="24" height="18" rx="2"/>
+  </defs>
+  <rect width="960" height="300" fill="#f4f0e5"/>
+  <g fill="#171719" fill-rule="evenodd">
+    <g transform="translate(30 28) scale(0.942 .97)">
+      <use href="#B" x="0"/>
+      <use href="#A" x="82"/>
+      <use href="#K" x="175"/>
+      <use href="#A" x="263"/>
+      <use href="#L" x="358"/>
+      <use href="#A" x="426"/>
+    </g>
+    <g transform="translate(30 132) scale(0.827 .97)">
+      <use href="#D" x="0"/>
+      <use href="#E" x="88"/>
+      <use href="#T" x="183"/>
+      <use href="#R" x="266"/>
+      <use href="#O" x="350"/>
+      <use href="#Y" x="426"/>
+      <use href="#A" x="498"/>
+    </g>
+  </g>
+  <g transform="translate(30 253)" fill="#171719">
+    <use href="#step" x="0" fill="#e94215"/>
+    <use href="#step" x="30.8" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="61.6" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="92.4" fill="#e94215"/>
+    <use href="#step" x="123.2" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="154" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="184.8" fill="#e94215"/>
+    <use href="#step" x="215.6" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="246.4" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="277.2" fill="#e94215"/>
+    <use href="#step" x="308" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="338.8" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="369.6" fill="#e94215"/>
+    <use href="#step" x="400.4" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="431.2" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+    <use href="#step" x="462" opacity=".32" transform="translate(0 5) scale(1 .45)"/>
+  </g>
+  <g transform="translate(772 150)">
+    <circle r="228" fill="#e94215"/>
+    <g fill="none" stroke="#171719" stroke-width="1.75">
+      <use href="#band" transform="rotate(0)"/>
+      <use href="#band" transform="rotate(18)"/>
+      <use href="#band" transform="rotate(36)"/>
+      <use href="#band" transform="rotate(54)"/>
+      <use href="#band" transform="rotate(72)"/>
+      <use href="#band" transform="rotate(90)"/>
+      <use href="#band" transform="rotate(108)"/>
+      <use href="#band" transform="rotate(126)"/>
+      <use href="#band" transform="rotate(144)"/>
+      <use href="#band" transform="rotate(162)"/>
+    </g>
+    <circle r="71" fill="#171719"/>
+    <circle r="64" fill="none" stroke="#e94215" stroke-width="2"/>
+    <path d="M-16 -32L36 0L-16 32Z" fill="#f7f1df"/>
+  </g>
+</svg>
