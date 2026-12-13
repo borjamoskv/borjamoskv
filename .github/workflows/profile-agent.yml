@@ -8,6 +8,8 @@ on:
     paths:
       - README.md
       - assets/profile-banner*.svg
+      - assets/five-in-sixteen.mid
+      - docs/profile-design.md
       - FLEET_LEDGER.md
       - tests/test_profile.py
       - tests/check_public_links.py
@@ -17,6 +19,8 @@ on:
     paths:
       - README.md
       - assets/profile-banner*.svg
+      - assets/five-in-sixteen.mid
+      - docs/profile-design.md
       - FLEET_LEDGER.md
       - tests/test_profile.py
       - tests/check_public_links.py

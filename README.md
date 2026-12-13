@@ -16,7 +16,7 @@ I’m a DJ and producer based in Bilbao, Basque Country. I make electronic music
 
 I built a MIDI bridge to control FL Studio. Its [rhythm generator](./docs/profile-design.md) made the pattern under the title, with five hits spread over sixteen steps.
 
-**[Download MIDI · 104 BPM](./assets/five-in-sixteen.mid?raw=true)** · [Set up FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) · [Browse the tools](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
+**[Download MIDI · 104 BPM](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid)** · [Set up FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) · [Browse the tools](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
 
 ## 02 / Naroa Gutiérrez Gil
 

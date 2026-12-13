@@ -13,7 +13,7 @@ x..x ..x. .x.. x...
 
 The [published rhythm generator](https://github.com/borjamoskv/flstudio-mcp/blob/2d4a9678448d2ceded400c653d8f9b021d551a04/scripts/euclidean_rhythm_generator.py#L13-L34) returns hits on steps 1, 4, 7, 10 and 13 for `bjorklund(5, 16)`. The gaps between hits, including the wrap to the next bar, are 3, 3, 3, 3 and 4 steps.
 
-[Download the MIDI loop](../assets/five-in-sixteen.mid?raw=true) or recreate it. To generate the notes, [set up FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) and call [`fl_generate_euclidean_rhythm`](https://github.com/borjamoskv/flstudio-mcp/blob/2d4a9678448d2ceded400c653d8f9b021d551a04/mcp_server.py#L516-L538) with these arguments. Setting swing to 50 keeps the hits on the grid.
+[Download the MIDI loop](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid) or recreate it. To generate the notes, [set up FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) and call [`fl_generate_euclidean_rhythm`](https://github.com/borjamoskv/flstudio-mcp/blob/2d4a9678448d2ceded400c653d8f9b021d551a04/mcp_server.py#L516-L538) with these arguments. Setting swing to 50 keeps the hits on the grid.
 
 ```json
 {"pulses": 5, "steps": 16, "bars": 1, "bpm": 104, "swing_percent": 50, "note_number": 36, "track_name": "Five in sixteen"}
@@ -37,4 +37,6 @@ python3 -B tests/check_public_links.py
 git diff --check
 ```
 
-The online check covers GitHub repositories. Check music and project pages separately. Preview both themes on GitHub, follow the cover and text links, and expand the project list with the keyboard. With images blocked, the song, DJ set and project links should remain available.
+The online check covers public repositories and compares the MIDI download with the local clip. The two download links point directly to the commit containing the MIDI file so GitHub skips its file viewer. When replacing the clip, update both links to the new commit.
+
+Check music and project pages separately. Preview both themes on GitHub, follow the cover and text links, and expand the project list with the keyboard. With images blocked, the song, DJ set and project links should remain available.

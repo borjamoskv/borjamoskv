@@ -78,6 +78,24 @@ class PublicProfileTests(unittest.TestCase):
         self.assertFalse(selected - active, "A project link is missing from the active public index")
         self.assertNotIn("CORTEX-PROFILE-AGENT:START", profile)
 
+    def test_midi_download_matches_the_clip_on_both_pages(self) -> None:
+        from check_public_links import check_midi
+
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        guide = (ROOT / "docs/profile-design.md").read_text(encoding="utf-8")
+        clip = (ROOT / "assets/five-in-sixteen.mid").read_bytes()
+        self.assertTrue(clip.startswith(b"MThd"))
+        with patch("check_public_links.urlopen") as mock_get:
+            with self.assertRaises(ValueError):
+                check_midi(profile, guide.replace("raw.githubusercontent.com", "github.com"), clip)
+            mock_get.assert_not_called()
+            mock_get.return_value = io.BytesIO(clip)
+            check_midi(profile, guide, clip)
+            for wrong in (clip[:-1], clip + b"x", b"<html>file viewer</html>"):
+                mock_get.return_value = io.BytesIO(wrong)
+                with self.assertRaises(ValueError):
+                    check_midi(profile, guide, clip)
+
     def test_links_normalize_case_and_release_paths(self) -> None:
         sample = "[Demo](https://github.com/borjamoskv/Demo/releases)"
         self.assertEqual(project_names(sample), {"demo"})
