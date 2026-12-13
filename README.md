@@ -1,24 +1,33 @@
 # Borja Moskv · Bakala de Troya
 
-I produce electronic music in Bilbao, Basque Country. I also write software for sound, agent control and formal proofs. On the systems side, you might know me as **Telmo Dinámico de Moskv**.
+![Music, code and formal methods — Borja Moskv, Bilbao](./assets/profile-banner.svg)
 
-[Music, video and essays](https://borjamoskv.com) · [BABYLON-60](https://babylon60.com)
+I produce electronic music in Bilbao, Basque Country, and build software for sound, agent control and formal proofs. On the systems side, you might know me as **Telmo Dinámico de Moskv**.
 
-## Selected projects
+[Explore the music tools](https://github.com/borjamoskv/flstudio-mcp) · [Visit Naroa’s museum](https://naroagutierrezgil.com/) · [Discover BABYLON-60](https://babylon60.com/)
 
-| Project | What you can explore |
-| --- | --- |
-| [FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) | A Python bridge between FL Studio, MIDI and tools that use the Model Context Protocol. |
-| [Naroa](https://github.com/borjamoskv/naroa.online) | An interactive portfolio for the visual artist Naroa Gutiérrez Gil. |
-| [BABYLON-60 verification](https://github.com/borjamoskv/babylon60-verification) | A Lean proof, published evidence and instructions for checking the files offline. |
-| [BABYLON-60 for Mac](https://github.com/borjamoskv/babylon60-installer/releases) | Versioned installers for Apple Silicon with release checksums. |
-| [Mac Maestro](https://github.com/borjamoskv/mac-maestro) | macOS automation using accessibility information and structured traces. |
-| [AXIOM-0](https://github.com/borjamoskv/axiom-0) | A Rust type kernel exploring quantitative type theory and normalization by evaluation. |
+## Music & art
 
-## Other work
+**[FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp)** — A local bridge for FL Studio transport, mixer controls and MIDI sequencing through the Model Context Protocol. Start with the [tool catalog](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md).
 
-[Anvil](https://github.com/borjamoskv/anvil-lang) explores contract verification with Z3 and Lean 4. [C5-REA](https://github.com/borjamoskv/c5-rea) is a toolkit for clean-room software analysis.
+**[Naroa](https://github.com/borjamoskv/naroa.online)** — An interactive museum and portfolio for visual artist Naroa Gutiérrez Gil, with an artwork catalog and exhibition journeys.
 
-The [public repository index](./FLEET_LEDGER.md) lists more projects, including archived experiments. Check each repository for its own terms, test results and limitations.
+## Agent tools
 
-[Profile license](./LICENSE.md) · [Security policy](./SECURITY.md)
+**[BABYLON-60](https://babylon60.com/)** — Authorization and mediated execution for AI agents. Explore the [verification mirror](https://github.com/borjamoskv/babylon60-verification) to inspect manifests, historical reports and the Lean model, or read the [Apple Silicon installation guide](https://github.com/borjamoskv/babylon60-installer). [Versioned downloads and checksums](https://github.com/borjamoskv/babylon60-installer/releases) are available separately.
+
+**[Mac Maestro](https://github.com/borjamoskv/mac-maestro)** — macOS automation built around accessibility information, safety gates and structured traces.
+
+**[C5-REA](https://github.com/borjamoskv/c5-rea)** — Clean-room analysis of supported native binaries and Electron archives, with structural evidence and separate behavior checks.
+
+## Languages & proofs
+
+**[AXIOM-0](https://github.com/borjamoskv/axiom-0)** — A Rust type kernel exploring quantitative type theory and normalization by evaluation.
+
+**[Anvil](https://github.com/borjamoskv/anvil-lang)** — An experimental systems language for expressing contracts and checking them with Z3, alongside separate Lean formal models.
+
+---
+
+Each project documents its own setup, licenses, test results and limitations. The [public repository index](./FLEET_LEDGER.md) includes more work and archived experiments.
+
+[Profile checks](https://github.com/borjamoskv/borjamoskv/actions/workflows/profile-agent.yml) · [Profile license](./LICENSE.md) · [Security policy](./SECURITY.md)

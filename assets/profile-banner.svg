@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title desc">
+  <title id="title">Music, code and formal methods</title>
+  <desc id="desc">An editorial banner with a coral audio waveform, a green step sequence and a blue bracket motif on a dark background.</desc>
+  <rect width="960" height="200" rx="8" fill="#14181e"/>
+  <path d="M32 153H928" stroke="#343b44"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="-1" fill="#f4f3ee">
+    <text x="32" y="72">MUSIC.</text>
+    <text x="352" y="72">CODE.</text>
+    <text x="672" y="72">PROOFS.</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 119H68L76 109L84 133L92 97L100 139L108 103L116 129L124 114L132 119H272" stroke="#ff957d"/>
+    <path d="M352 119H392V99H432V139H472V109H512V119H592" stroke="#c6ed8b"/>
+    <path d="M694 99L674 119L694 139M906 99L926 119L906 139M724 119H874" stroke="#9fcbff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2" fill="#b9c1cb">
+    <text x="32" y="183">BORJA MOSKV</text>
+    <text x="928" y="183" text-anchor="end">BILBAO / BASQUE COUNTRY</text>
+  </g>
+</svg>
