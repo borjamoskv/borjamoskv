@@ -1,49 +1,45 @@
 # Borja Moskv
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
-  <img src="./assets/profile-banner-light.svg" alt="Bakala de Troya — a typographic record sleeve with a circular signal study" width="960" />
-</picture>
+<a href="https://borjamoskv.bandcamp.com/track/bakala-de-troya">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
+    <img src="./assets/profile-banner-light.svg" width="960" alt="Listen to Bakala de Troya by Borja Moskv on Bandcamp" />
+  </picture>
+</a>
 
-I make electronic music and build software for sound, visual art and agent execution. Based in **Bilbao, Basque Country**. **Bakala de Troya** in music; **Telmo Dinámico de Moskv** in systems.
+I’m a DJ and producer based in Bilbao, Basque Country. I make electronic music as **Bakala de Troya** and write software as **Telmo Dinámico de Moskv**.
 
-[Music tools](https://github.com/borjamoskv/flstudio-mcp) · [Art museum](https://naroagutierrezgil.com/) · [Agent infrastructure](https://babylon60.com/)
+**[Listen on Bandcamp](https://borjamoskv.bandcamp.com/track/bakala-de-troya)** · [DJ set on YouTube](https://www.youtube.com/watch?v=YvGpocK-Iqg)
 
-## Selected work
+## 01 / FL Studio MCP
 
-### 01 / FL Studio MCP
+I built a MIDI bridge to control FL Studio. Its [rhythm generator](./docs/profile-design.md) made the pattern under the title, with five hits spread over sixteen steps.
 
-Connect music tools to a working DAW. A local bridge for FL Studio transport, mixer controls and MIDI sequencing through the Model Context Protocol.
+**[Download MIDI · 104 BPM](./assets/five-in-sixteen.mid?raw=true)** · [Set up FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) · [Browse the tools](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
 
-**[Explore the tools →](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)** · [Source & setup](https://github.com/borjamoskv/flstudio-mcp)
+## 02 / Naroa Gutiérrez Gil
 
-### 02 / Naroa
+Start with [*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/), a portrait on natural slate. I built Naroa’s museum in Basque, Spanish and English, with an optional soundtrack synthesized in the browser.
 
-A museum on the web for visual artist Naroa Gutiérrez Gil. Explore the artwork, exhibition journeys and catalog in an interactive portfolio.
+**[Enter the museum](https://naroagutierrezgil.com/en/)** · [Explore the source](https://github.com/borjamoskv/naroa.online)
 
-**[Enter the museum →](https://naroagutierrezgil.com/)** · [Source](https://github.com/borjamoskv/naroa.online)
+## 03 / BABYLON-60
 
-### 03 / BABYLON-60
+What happens when an AI agent tries to use the same permission twice? In this recorded demo, BABYLON-60 allows one file write, rejects a different target and blocks a second write even after a restart.
 
-Authorization and mediated execution for AI agents. The public verification mirror separates artifact integrity, formal models and historical runtime evidence.
-
-**[Inspect the evidence →](https://github.com/borjamoskv/babylon60-verification)** · [Project](https://babylon60.com/) · [Install on Apple Silicon](https://github.com/borjamoskv/babylon60-installer)
-
-## Further work
+**[Inspect the demo](https://babylon60.com/en/demo/)** · [Check the Lean proof](https://github.com/borjamoskv/babylon60-verification) · [Install on Apple Silicon](https://github.com/borjamoskv/babylon60-installer)
 
 <details>
-<summary>Type kernels, languages, software analysis & macOS automation</summary>
+<summary><strong>More projects</strong> · Languages, analysis and macOS</summary>
 
-- **[AXIOM-0](https://github.com/borjamoskv/axiom-0)** — Rust type kernel exploring quantitative type theory and normalization by evaluation.
-- **[Anvil](https://github.com/borjamoskv/anvil-lang)** — Experimental systems language with Z3 contract checks and separate Lean formal models.
-- **[C5-REA](https://github.com/borjamoskv/c5-rea)** — Clean-room analysis of supported native binaries and Electron archives, with separate structural and behavior checks.
-- **[Mac Maestro](https://github.com/borjamoskv/mac-maestro)** — macOS automation using accessibility information, safety gates and structured traces.
+- [AXIOM-0](https://github.com/borjamoskv/axiom-0) explores quantitative type theory in a Rust type checker.
+- [Anvil](https://github.com/borjamoskv/anvil-lang) checks program contracts with Z3 and includes separate formal models in Lean.
+- [C5-REA](https://github.com/borjamoskv/c5-rea) examines the structure of native binaries and Electron archives.
+- [Mac Maestro](https://github.com/borjamoskv/mac-maestro) uses macOS accessibility information to automate interface actions and record what happened.
 
 </details>
 
 ---
 
-Each project documents its own setup, license, test results and limitations.
-
-[All public projects](./FLEET_LEDGER.md) · [Profile checks](https://github.com/borjamoskv/borjamoskv/actions/workflows/profile-agent.yml) · [License](./LICENSE.md) · [Security](./SECURITY.md)
+[Public repositories](./FLEET_LEDGER.md) · [Profile checks](https://github.com/borjamoskv/borjamoskv/actions/workflows/profile-agent.yml) · [License](./LICENSE.md) · [Security](./SECURITY.md)
