@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - README.md
+      - assets/profile-banner*.svg
       - FLEET_LEDGER.md
       - tests/test_profile.py
       - tests/check_public_links.py
@@ -15,6 +16,7 @@ on:
     branches: [main]
     paths:
       - README.md
+      - assets/profile-banner*.svg
       - FLEET_LEDGER.md
       - tests/test_profile.py
       - tests/check_public_links.py

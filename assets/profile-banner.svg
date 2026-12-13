@@ -1,20 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title desc">
-  <title id="title">Music, code and formal methods</title>
-  <desc id="desc">An editorial banner with a coral audio waveform, a green step sequence and a blue bracket motif on a dark background.</desc>
-  <rect width="960" height="200" rx="8" fill="#14181e"/>
-  <path d="M32 153H928" stroke="#343b44"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="-1" fill="#f4f3ee">
-    <text x="32" y="72">MUSIC.</text>
-    <text x="352" y="72">CODE.</text>
-    <text x="672" y="72">PROOFS.</text>
-  </g>
-  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 119H68L76 109L84 133L92 97L100 139L108 103L116 129L124 114L132 119H272" stroke="#ff957d"/>
-    <path d="M352 119H392V99H432V139H472V109H512V119H592" stroke="#c6ed8b"/>
-    <path d="M694 99L674 119L694 139M906 99L926 119L906 139M724 119H874" stroke="#9fcbff"/>
-  </g>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2" fill="#b9c1cb">
-    <text x="32" y="183">BORJA MOSKV</text>
-    <text x="928" y="183" text-anchor="end">BILBAO / BASQUE COUNTRY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Bakala de Troya — sound and systems</title>
+  <desc id="desc">A typographic sleeve for Borja Moskv. An original circular signal study is drawn from twenty-four rotated ellipses. Decorative geometry, not an audio measurement.</desc>
+  <defs>
+    <ellipse id="orbit" cx="0" cy="0" rx="118" ry="40"/>
+    <clipPath id="frame"><rect width="960" height="360"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="360" fill="#141517"/>
+    <g fill="#b8b8b0" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">
+      <text x="36" y="39">BILBAO / BASQUE COUNTRY</text>
+      <text x="924" y="39" text-anchor="end">SOUND + SYSTEMS</text>
+    </g>
+    <path d="M36 58H924M36 306H924" stroke="#464744"/>
+    <g fill="#f0eee7" font-family="Arial, Helvetica, sans-serif" font-size="106" font-weight="900" letter-spacing="-6">
+      <text x="29" y="165">BAKALA</text>
+      <text x="29" y="268">DE TROYA</text>
+    </g>
+    <g transform="translate(773 183)" fill="none" stroke="#ff7047" stroke-width="1.3">
+    <use href="#orbit" transform="rotate(0)"/>
+    <use href="#orbit" transform="rotate(7.5)"/>
+    <use href="#orbit" transform="rotate(15)"/>
+    <use href="#orbit" transform="rotate(22.5)"/>
+    <use href="#orbit" transform="rotate(30)"/>
+    <use href="#orbit" transform="rotate(37.5)"/>
+    <use href="#orbit" transform="rotate(45)"/>
+    <use href="#orbit" transform="rotate(52.5)"/>
+    <use href="#orbit" transform="rotate(60)"/>
+    <use href="#orbit" transform="rotate(67.5)"/>
+    <use href="#orbit" transform="rotate(75)"/>
+    <use href="#orbit" transform="rotate(82.5)"/>
+    <use href="#orbit" transform="rotate(90)"/>
+    <use href="#orbit" transform="rotate(97.5)"/>
+    <use href="#orbit" transform="rotate(105)"/>
+    <use href="#orbit" transform="rotate(112.5)"/>
+    <use href="#orbit" transform="rotate(120)"/>
+    <use href="#orbit" transform="rotate(127.5)"/>
+    <use href="#orbit" transform="rotate(135)"/>
+    <use href="#orbit" transform="rotate(142.5)"/>
+    <use href="#orbit" transform="rotate(150)"/>
+    <use href="#orbit" transform="rotate(157.5)"/>
+    <use href="#orbit" transform="rotate(165)"/>
+    <use href="#orbit" transform="rotate(172.5)"/>
+    </g>
+    <circle cx="773" cy="183" r="8" fill="#ff7047"/>
+    <g fill="#b8b8b0" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="1.5">
+      <text x="36" y="338">BORJA MOSKV</text>
+      <text x="924" y="338" text-anchor="end">MUSIC / ART / SOFTWARE</text>
+    </g>
   </g>
 </svg>

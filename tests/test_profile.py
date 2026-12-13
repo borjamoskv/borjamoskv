@@ -4,6 +4,7 @@ import io
 import json
 import re
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
 
@@ -16,6 +17,57 @@ def project_names(markdown: str) -> set[str]:
 
 
 class PublicProfileTests(unittest.TestCase):
+    def test_both_color_schemes_have_a_local_image_and_accessible_fallback(self) -> None:
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        picture_match = re.search(r"<picture>.*?</picture>", profile, re.S)
+        self.assertIsNotNone(picture_match, "Profile picture markup is missing")
+        assert picture_match is not None
+        picture = ET.fromstring(picture_match.group())
+        sources = {node.attrib["media"]: node.attrib["srcset"]
+                   for node in picture.findall("source")}
+        self.assertEqual(set(sources), {
+            "(prefers-color-scheme: dark)", "(prefers-color-scheme: light)",
+        })
+        fallback = picture.find("img")
+        self.assertIsNotNone(fallback)
+        assert fallback is not None
+        self.assertTrue(fallback.attrib.get("alt", "").strip())
+        self.assertEqual(fallback.attrib["src"], sources["(prefers-color-scheme: light)"])
+        dimensions = set()
+        for source in sources.values():
+            with self.subTest(source=source):
+                path = (ROOT / source).resolve()
+                self.assertTrue(path.is_relative_to(ROOT.resolve()))
+                self.assertTrue(path.is_file(), f"Missing profile image: {source}")
+                self.assertLess(path.stat().st_size, 8192)
+                svg = ET.parse(path).getroot()
+                dimensions.add(svg.attrib["viewBox"])
+        self.assertEqual(len(dimensions), 1, "Theme variants must preserve the layout")
+
+    def test_profile_vectors_render_without_scripts_fonts_or_external_requests(self) -> None:
+        namespace = {"svg": "http://www.w3.org/2000/svg"}
+        allowed = {"svg", "title", "desc", "defs", "ellipse", "clipPath",
+                   "rect", "g", "path", "text", "use", "circle"}
+        images = list((ROOT / "assets").glob("profile-banner*.svg"))
+        self.assertTrue(images)
+        for path in images:
+            with self.subTest(path=path.name):
+                svg = ET.parse(path).getroot()
+                self.assertTrue(svg.findtext("svg:title", namespaces=namespace))
+                self.assertTrue(svg.findtext("svg:desc", namespaces=namespace))
+                ids = {node.attrib["id"] for node in svg.iter() if "id" in node.attrib}
+                for node in svg.iter():
+                    self.assertIn(node.tag.removeprefix("{http://www.w3.org/2000/svg}"), allowed)
+                    for name, value in node.attrib.items():
+                        self.assertFalse(name.lower().startswith("on"))
+                        self.assertNotEqual(name, "style")
+                        self.assertNotRegex(value, r"(?:https?:|data:|//)")
+                        if name.endswith("href"):
+                            self.assertTrue(value.startswith("#"))
+                            self.assertIn(value[1:], ids)
+                        for reference in re.findall(r"url\(#([^)]+)\)", value):
+                            self.assertIn(reference, ids)
+
     def test_links_reference_active_public_projects(self) -> None:
         ledger = (ROOT / "FLEET_LEDGER.md").read_text(encoding="utf-8")
         profile = (ROOT / "README.md").read_text(encoding="utf-8")
