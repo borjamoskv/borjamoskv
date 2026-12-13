@@ -14,19 +14,21 @@ I’m a DJ and producer based in Bilbao, Basque Country. I make electronic music
 
 ## 01 / FL Studio MCP
 
-I built a MIDI bridge to control FL Studio. Its [rhythm generator](./docs/profile-design.md) made the pattern under the title, with five hits spread over sixteen steps.
+The five orange marks on the cover are a drum loop. I made it with the [rhythm generator](./docs/profile-design.md) in my [MIDI bridge for FL Studio](https://github.com/borjamoskv/flstudio-mcp).
 
-**[Download MIDI · 104 BPM](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid)** · [Set up FL Studio MCP](https://github.com/borjamoskv/flstudio-mcp) · [Browse the tools](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
+**[Remix it in Strudel](https://strudel.cc/#Ly8gRklWRSBJTiBTSVhURUVOIC8gQk9SSkEgTU9TS1YKc2V0Y3BtKDEwNC80KQoKLy8gMDEgLyBUdW5lIHRoZSBraWNrCiQ6IHMoImJkIikKICAuc3RydWN0KCJ4IH4gfiB4ICB%2BIH4geCB%2BICB%2BIHggfiB%2BICB4IH4gfiB%2BIikKICAuZ2FpbigiMSAwLjczQDE1IikKICAuc3BlZWQoc2xpZGVyKDEsIDAuNiwgMS41LCAwLjAxKSkKICAuY29sb3IoIiNmZjYyMzgiKQogIC5fcGlhbm9yb2xsKHtjeWNsZXM6IDF9KQoKLy8gMDIgLyBCcmluZyBpbiB0aGUgaGF0cwokOiBzKCJbfiBoaF0qNCIpCiAgLmdhaW4oc2xpZGVyKDAsIDAsIDAuNiwgMC4wMSkp)**. Press **play**, tune the kick with the first slider and bring in the hi-hats with the second.
+
+[Download MIDI · 104 BPM](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid) · [Browse FL Studio tools](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
 
 ## 02 / Naroa Gutiérrez Gil
 
-Start with [*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/), a portrait on natural slate. I built Naroa’s museum in Basque, Spanish and English, with an optional soundtrack synthesized in the browser.
+[*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/) is a portrait on natural slate. I built Naroa’s museum in Basque, Spanish and English. Turn on the sound and your browser synthesizes the soundtrack.
 
 **[Enter the museum](https://naroagutierrezgil.com/en/)** · [Explore the source](https://github.com/borjamoskv/naroa.online)
 
 ## 03 / BABYLON-60
 
-What happens when an AI agent tries to use the same permission twice? In this recorded demo, BABYLON-60 allows one file write, rejects a different target and blocks a second write even after a restart.
+Can an AI agent reuse a permission after a restart? In this recorded demo, BABYLON-60 allows one file write, rejects a different target and blocks a second write after the restart.
 
 **[Inspect the demo](https://babylon60.com/en/demo/)** · [Check the Lean proof](https://github.com/borjamoskv/babylon60-verification) · [Install on Apple Silicon](https://github.com/borjamoskv/babylon60-installer)
 

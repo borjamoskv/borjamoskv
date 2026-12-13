@@ -1,5 +1,6 @@
 """Offline regression checks for the hand-edited profile."""
 
+import base64
 import io
 import json
 import re
@@ -7,6 +8,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = re.compile(r"https://github[.]com/borjamoskv/([a-z0-9._-]+)", re.I)
@@ -77,6 +79,26 @@ class PublicProfileTests(unittest.TestCase):
         self.assertTrue(selected, "No project links found")
         self.assertFalse(selected - active, "A project link is missing from the active public index")
         self.assertNotIn("CORTEX-PROFILE-AGENT:START", profile)
+
+    def test_remix_links_load_the_documented_pattern_on_both_covers(self) -> None:
+        guide = (ROOT / "docs/profile-design.md").read_text(encoding="utf-8")
+        profile = (ROOT / "README.md").read_text(encoding="utf-8")
+        link = re.compile(r"\]\(https://strudel\.cc/#([^)]+)\)")
+        fragments = link.findall(profile)
+        self.assertEqual(len(fragments), 1)
+        self.assertEqual(link.findall(guide), fragments)
+        program = base64.b64decode(unquote(fragments[0]), validate=True).decode("utf-8")
+        self.assertIn("```js\n" + program + "\n```", guide)
+        self.assertIn("setcpm(104/4)", program)
+        pattern = re.findall(r'\.struct\("([x~ ]+)"\)', program)
+        self.assertEqual(len(pattern), 1)
+        steps = pattern[0].split()
+        self.assertEqual(len(steps), 16)
+        self.assertEqual([i for i, step in enumerate(steps, 1) if step == "x"], [1, 4, 7, 10, 13])
+        for path in (ROOT / "assets").glob("profile-banner*.svg"):
+            with self.subTest(cover=path.name):
+                pads = ET.parse(path).findall(".//{*}use[@href='#step']")
+                self.assertEqual(["x" if "fill" in pad.attrib else "~" for pad in pads], steps)
 
     def test_midi_download_matches_the_clip_on_both_pages(self) -> None:
         from check_public_links import check_midi

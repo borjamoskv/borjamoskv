@@ -2,6 +2,31 @@
 
 The [profile cover](../README.md) links to [Bakala de Troya on Bandcamp](https://borjamoskv.bandcamp.com/track/bakala-de-troya). The sixteen pads under the title illustrate a separate FL Studio MCP example. They are independent of the recording.
 
+## Play it in your browser
+
+[Open Five in Sixteen in Strudel](https://strudel.cc/#Ly8gRklWRSBJTiBTSVhURUVOIC8gQk9SSkEgTU9TS1YKc2V0Y3BtKDEwNC80KQoKLy8gMDEgLyBUdW5lIHRoZSBraWNrCiQ6IHMoImJkIikKICAuc3RydWN0KCJ4IH4gfiB4ICB%2BIH4geCB%2BICB%2BIHggfiB%2BICB4IH4gfiB%2BIikKICAuZ2FpbigiMSAwLjczQDE1IikKICAuc3BlZWQoc2xpZGVyKDEsIDAuNiwgMS41LCAwLjAxKSkKICAuY29sb3IoIiNmZjYyMzgiKQogIC5fcGlhbm9yb2xsKHtjeWNsZXM6IDF9KQoKLy8gMDIgLyBCcmluZyBpbiB0aGUgaGF0cwokOiBzKCJbfiBoaF0qNCIpCiAgLmdhaW4oc2xpZGVyKDAsIDAsIDAuNiwgMC4wMSkp) and press **play**. The first slider changes the pitch of the kick. The second fades in offbeat hi-hats, which start silent and are separate from the MIDI part. If the welcome panel covers the controls on a phone, close it with **×**.
+
+To change the groove, replace the last `~` with `x` in the `struct` line and press **update**. Listen for the extra hit just before the loop starts again.
+
+The [long URL format](https://strudel.cc/technical-manual/project-start/) stores the program in the link itself. You can also paste this code into a blank editor at [strudel.cc](https://strudel.cc/).
+
+```js
+// FIVE IN SIXTEEN / BORJA MOSKV
+setcpm(104/4)
+
+// 01 / Tune the kick
+$: s("bd")
+  .struct("x ~ ~ x  ~ ~ x ~  ~ x ~ ~  x ~ ~ ~")
+  .gain("1 0.73@15")
+  .speed(slider(1, 0.6, 1.5, 0.01))
+  .color("#ff6238")
+  ._pianoroll({cycles: 1})
+
+// 02 / Bring in the hats
+$: s("[~ hh]*4")
+  .gain(slider(0, 0, 0.6, 0.01))
+```
+
 ## Read the pattern
 
 Read from left to right. The tall orange pads are hits. The shorter bars are rests. The four groups below each span one beat of a 4/4 bar.
@@ -37,6 +62,6 @@ python3 -B tests/check_public_links.py
 git diff --check
 ```
 
-The online check covers public repositories and compares the MIDI download with the local clip. The two download links point directly to the commit containing the MIDI file so GitHub skips its file viewer. When replacing the clip, update both links to the new commit.
+The offline tests compare the Strudel links with the code above and the kick pattern with both covers. The online check covers public repositories and compares the MIDI download with the local clip. The two download links point directly to the commit containing the MIDI file so GitHub skips its file viewer. When replacing the clip, update both links to the new commit.
 
 Check music and project pages separately. Preview both themes on GitHub, follow the cover and text links, and expand the project list with the keyboard. With images blocked, the song, DJ set and project links should remain available.
