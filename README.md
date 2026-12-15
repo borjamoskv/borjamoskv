@@ -8,37 +8,37 @@
   </picture>
 </a>
 
-I’m a DJ and producer based in Bilbao, Basque Country. I make electronic music as **Bakala de Troya** and write software as **Telmo Dinámico de Moskv**.
+DJ, electronic producer and systems builder in Bilbao, Basque Country. I release music as **Bakala de Troya** and write software under **Telmo Dinámico de Moskv**. Everything below either makes sound or checks a claim.
 
 **[Listen on Bandcamp](https://borjamoskv.bandcamp.com/track/bakala-de-troya)** · [DJ set on YouTube](https://www.youtube.com/watch?v=YvGpocK-Iqg)
 
 ## 01 / FL Studio MCP
 
-I built a [MIDI bridge for FL Studio](https://github.com/borjamoskv/flstudio-mcp). Its [rhythm generator](./docs/profile-design.md) put those five orange hits on the cover.
+A local [MCP server and MIDI bridge for FL Studio](https://github.com/borjamoskv/flstudio-mcp) for transport, mixer and pattern control. Those five orange pads on the cover plot its 5/16 Euclidean kick loop ([pattern notes](./docs/profile-design.md)).
 
-**[Remix it in Strudel](https://strudel.cc/#Ly8gRklWRSBJTiBTSVhURUVOIC8gQk9SSkEgTU9TS1YKc2V0Y3BtKDEwNC80KQoKLy8gMDEgLyBUdW5lIHRoZSBraWNrCiQ6IHMoImJkIikKICAuc3RydWN0KCJ4IH4gfiB4ICB%2BIH4geCB%2BICB%2BIHggfiB%2BICB4IH4gfiB%2BIikKICAuZ2FpbigiMSAwLjczQDE1IikKICAuc3BlZWQoc2xpZGVyKDEsIDAuNiwgMS41LCAwLjAxKSkKICAuY29sb3IoIiNmZjYyMzgiKQogIC5fcGlhbm9yb2xsKHtjeWNsZXM6IDF9KQoKLy8gMDIgLyBCcmluZyBpbiB0aGUgaGF0cwokOiBzKCJbfiBoaF0qNCIpCiAgLmdhaW4oc2xpZGVyKDAsIDAsIDAuNiwgMC4wMSkp)**. Press **play**. On mobile, close **welcome** (×). Tune the kick and mix in the hi-hats.
+**[Play and remix in Strudel](https://strudel.cc/#Ly8gRklWRSBJTiBTSVhURUVOIC8gQk9SSkEgTU9TS1YKc2V0Y3BtKDEwNC80KQoKLy8gMDEgLyBUdW5lIHRoZSBraWNrCiQ6IHMoImJkIikKICAuc3RydWN0KCJ4IH4gfiB4ICB%2BIH4geCB%2BICB%2BIHggfiB%2BICB4IH4gfiB%2BIikKICAuZ2FpbigiMSAwLjczQDE1IikKICAuc3BlZWQoc2xpZGVyKDEsIDAuNiwgMS41LCAwLjAxKSkKICAuY29sb3IoIiNmZjYyMzgiKQogIC5fcGlhbm9yb2xsKHtjeWNsZXM6IDF9KQoKLy8gMDIgLyBCcmluZyBpbiB0aGUgaGF0cwokOiBzKCJbfiBoaF0qNCIpCiAgLmdhaW4oc2xpZGVyKDAsIDAsIDAuNiwgMC4wMSkp)** — press **play** to tune the kick and mix in the hi-hats *(on mobile, close the **welcome** panel with × first)*.
 
-[Download MIDI · 104 BPM](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid) · [FL Studio tools](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
+[Download MIDI (104 BPM)](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid) · [Tool catalogue](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
 
 ## 02 / Naroa Gutiérrez Gil
 
-[*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/) is a portrait on natural slate. I built Naroa’s museum in Basque, Spanish and English. Turn on the sound and your browser synthesizes the soundtrack.
+An online museum for Bilbao portrait artist Naroa Gutiérrez Gil in Basque, Spanish and English, featuring works such as [*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/) on natural slate. Turn on sound and your browser synthesizes the soundtrack live.
 
-**[Enter the museum](https://naroagutierrezgil.com/en/)** · [Explore the source](https://github.com/borjamoskv/naroa.online)
+**[Enter the museum](https://naroagutierrezgil.com/en/)** · [Source code](https://github.com/borjamoskv/naroa.online)
 
 ## 03 / BABYLON-60
 
-Can an AI agent reuse a permission after a restart? In this recorded demo, BABYLON-60 allows one file write, rejects a different target and blocks a second write after the restart.
+Single-use, target-bound authorization for AI agents that holds across restarts. In the recorded demo, one file write succeeds, a different target is rejected and a second write after restart is blocked. A public verification mirror checks manifest integrity and compiles the `AX0` proof in Lean.
 
-**[Inspect the demo](https://babylon60.com/en/demo/)** · [Check the Lean proof](https://github.com/borjamoskv/babylon60-verification) · [Install on Apple Silicon](https://github.com/borjamoskv/babylon60-installer)
+**[Inspect the demo](https://babylon60.com/en/demo/)** · [Verify in Lean](https://github.com/borjamoskv/babylon60-verification) · [Install locally](https://github.com/borjamoskv/babylon60-installer)
 
 <details>
-<summary><strong>More projects</strong> · Languages, analysis and macOS</summary>
+<summary><strong>More projects</strong> · Languages, binary analysis and macOS</summary>
 
-- [AXIOM-0](https://github.com/borjamoskv/axiom-0) explores quantitative type theory in a Rust type checker.
-- [Anvil](https://github.com/borjamoskv/anvil-lang) checks program contracts with Z3 and includes separate formal models in Lean.
-- [C5-REA](https://github.com/borjamoskv/c5-rea) examines the structure of native binaries and Electron archives.
-- [Mac Maestro](https://github.com/borjamoskv/mac-maestro) uses macOS accessibility information to automate interface actions and record what happened.
+- **[AXIOM-0](https://github.com/borjamoskv/axiom-0)** — Rust type checker implementing quantitative type theory.
+- **[Anvil](https://github.com/borjamoskv/anvil-lang)** — Rust contract checker backed by Z3, with separate formal models in Lean.
+- **[C5-REA](https://github.com/borjamoskv/c5-rea)** — Structural inspector for native binaries and Electron archives.
+- **[Mac Maestro](https://github.com/borjamoskv/mac-maestro)** — macOS accessibility-driven UI automation with structured execution traces.
 
 </details>
 
