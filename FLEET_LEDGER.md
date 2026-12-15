@@ -1,26 +1,25 @@
 # 🏛️ SWARM-100 Sovereign Fleet Telemetry Ledger
 
-* **Timestamp:** `2026-12-13 00:14 UTC`
-* **Public Fleet:** `32` total (`16` active · `16` archived)
-* **Merkle / SHA-256 Lineage (`O1`):** `c5594a1397bf72ae60a9527ad08484ad58aa7e3cb3b4edaedd68c9aca6ee4c96`
+* **Timestamp:** `2026-12-15 17:27 UTC`
+* **Public Fleet:** `31` total (`15` active · `16` archived)
+* **Merkle / SHA-256 Lineage (`O1`):** `32fd9666de474fc38d19a0e3f142d51785a0b188d4ee30eef9ed683a816f635c`
 
 | Repository | Status | Language | License | Last Push |
 | :--- | :--- | :--- | :--- | :--- |
-| [`anvil-lang`](https://github.com/borjamoskv/anvil-lang) | `ACTIVE` | Rust | `MIT` | `2026-12-11` |
-| [`axiom-0`](https://github.com/borjamoskv/axiom-0) | `ACTIVE` | Rust | `MIT` | `2026-12-06` |
-| [`babylon60-installer`](https://github.com/borjamoskv/babylon60-installer) | `ACTIVE` | None | `NONE` | `2026-12-05` |
+| [`anvil-lang`](https://github.com/borjamoskv/anvil-lang) | `ACTIVE` | Rust | `MIT` | `2026-12-13` |
+| [`axiom-0`](https://github.com/borjamoskv/axiom-0) | `ACTIVE` | Rust | `MIT` | `2026-12-13` |
+| [`babylon60-installer`](https://github.com/borjamoskv/babylon60-installer) | `ACTIVE` | JavaScript | `NONE` | `2026-12-15` |
 | [`babylon60-verification`](https://github.com/borjamoskv/babylon60-verification) | `ACTIVE` | Python | `NOASSERTION` | `2026-12-10` |
-| [`borjamoskv`](https://github.com/borjamoskv/borjamoskv) | `ACTIVE` | HTML | `NOASSERTION` | `2026-12-12` |
+| [`borjamoskv`](https://github.com/borjamoskv/borjamoskv) | `ACTIVE` | HTML | `NOASSERTION` | `2026-12-15` |
 | [`c5-rea`](https://github.com/borjamoskv/c5-rea) | `ACTIVE` | Python | `MIT` | `2026-11-29` |
 | [`c5-socint-extraction-suite`](https://github.com/borjamoskv/c5-socint-extraction-suite) | `ACTIVE` | Python | `MIT` | `2026-12-07` |
 | [`escohotado-corpus`](https://github.com/borjamoskv/escohotado-corpus) | `ACTIVE` | Python | `MIT` | `2026-12-11` |
-| [`flstudio-mcp`](https://github.com/borjamoskv/flstudio-mcp) | `ACTIVE` | Python | `NOASSERTION` | `2026-12-11` |
+| [`flstudio-mcp`](https://github.com/borjamoskv/flstudio-mcp) | `ACTIVE` | Python | `NOASSERTION` | `2026-12-15` |
 | [`ibc-contracts`](https://github.com/borjamoskv/ibc-contracts) | `ACTIVE` | None | `Apache-2.0` | `2026-12-11` |
-| [`mac-maestro`](https://github.com/borjamoskv/mac-maestro) | `ACTIVE` | Python | `Apache-2.0` | `2026-11-26` |
-| [`naroa.online`](https://github.com/borjamoskv/naroa.online) | `ACTIVE` | HTML | `NOASSERTION` | `2026-12-11` |
+| [`mac-maestro`](https://github.com/borjamoskv/mac-maestro) | `ACTIVE` | Python | `Apache-2.0` | `2026-12-13` |
+| [`naroa.online`](https://github.com/borjamoskv/naroa.online) | `ACTIVE` | JavaScript | `NOASSERTION` | `2026-12-13` |
 | [`para-diana`](https://github.com/borjamoskv/para-diana) | `ACTIVE` | Python | `NOASSERTION` | `2026-12-11` |
 | [`ratchet`](https://github.com/borjamoskv/ratchet) | `ACTIVE` | None | `MIT` | `2026-12-05` |
-| [`teorema-robinson-moskv`](https://github.com/borjamoskv/teorema-robinson-moskv) | `ACTIVE` | Python | `NOASSERTION` | `2026-12-11` |
 | [`tt-metal`](https://github.com/borjamoskv/tt-metal) | `ACTIVE` | Python | `Apache-2.0` | `2026-10-28` |
 | [`ComfyUI`](https://github.com/borjamoskv/ComfyUI) | `ARCHIVED` | None | `GPL-3.0` | `2026-08-03` |
 | [`MiMo-Audio`](https://github.com/borjamoskv/MiMo-Audio) | `ARCHIVED` | Python | `NOASSERTION` | `2026-08-03` |
