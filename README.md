@@ -8,7 +8,7 @@
   </picture>
 </a>
 
-DJ, electronic producer and systems builder in Bilbao, Basque Country. I release music as **Bakala de Troya** and build tools for music and software verification.
+DJ, electronic producer and systems builder in Bilbao, Basque Country. I release music as **Bakala de Troya** and build music tools, interactive web projects and systems for AI-agent permissions.
 
 ## Music
 
@@ -16,21 +16,21 @@ DJ, electronic producer and systems builder in Bilbao, Basque Country. I release
 
 ## Selected projects
 
-### 01 / FL Studio MCP
+### 01 / FL Studio MCP — Music tools
 
-A local [MCP server and MIDI bridge for FL Studio](https://github.com/borjamoskv/flstudio-mcp) for transport, mixer and pattern control. Those five orange pads on the cover plot its 5/16 Euclidean kick loop ([pattern notes](./docs/profile-design.md)).
+A local [MCP server and MIDI bridge for FL Studio](https://github.com/borjamoskv/flstudio-mcp) lets you control transport, the mixer and patterns. The five orange pads on the cover mark a 5/16 Euclidean kick loop ([pattern notes](./docs/profile-design.md)).
 
 **[Play and remix in Strudel](https://strudel.cc/#Ly8gRklWRSBJTiBTSVhURUVOIC8gQk9SSkEgTU9TS1YKc2V0Y3BtKDEwNC80KQoKLy8gMDEgLyBUdW5lIHRoZSBraWNrCiQ6IHMoImJkIikKICAuc3RydWN0KCJ4IH4gfiB4ICB%2BIH4geCB%2BICB%2BIHggfiB%2BICB4IH4gfiB%2BIikKICAuZ2FpbigiMSAwLjczQDE1IikKICAuc3BlZWQoc2xpZGVyKDEsIDAuNiwgMS41LCAwLjAxKSkKICAuY29sb3IoIiNmZjYyMzgiKQogIC5fcGlhbm9yb2xsKHtjeWNsZXM6IDF9KQoKLy8gMDIgLyBCcmluZyBpbiB0aGUgaGF0cwokOiBzKCJbfiBoaF0qNCIpCiAgLmdhaW4oc2xpZGVyKDAsIDAsIDAuNiwgMC4wMSkp)** — press **play** to tune the kick and mix in the hi-hats *(on mobile, close the **welcome** panel with × first)*.
 
 [Download MIDI (104 BPM)](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid) · [Tool catalogue](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
 
-### 02 / Naroa Gutiérrez Gil
+### 02 / Naroa Gutiérrez Gil — Digital museum
 
 An online museum for Bilbao portrait artist Naroa Gutiérrez Gil in Basque, Spanish and English, featuring works such as [*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/) on natural slate. Turn on sound and your browser synthesizes the soundtrack live.
 
 **[Enter the museum](https://naroagutierrezgil.com/en/)** · [Source code](https://github.com/borjamoskv/naroa.online)
 
-### 03 / BABYLON-60
+### 03 / BABYLON-60 — AI-agent permissions
 
 BABYLON-60 is a single-use permission system for AI agents: permission is tied to a specific target and stays used after a restart. In the recorded demo, one file write succeeds; a different target is rejected and a second write after restart is blocked. A public verification mirror checks manifest integrity and compiles the `AX0` proof in Lean.
 
