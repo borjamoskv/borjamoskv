@@ -8,11 +8,15 @@
   </picture>
 </a>
 
-DJ, electronic producer and systems builder in Bilbao, Basque Country. I release music as **Bakala de Troya** and write software under **Telmo Dinámico de Moskv**. Everything below either makes sound or checks a claim.
+DJ, electronic producer and systems builder in Bilbao, Basque Country. I release music as **Bakala de Troya** and build tools for music and software verification.
+
+## Music
 
 **[Listen on Bandcamp](https://borjamoskv.bandcamp.com/track/bakala-de-troya)** · [DJ set on YouTube](https://www.youtube.com/watch?v=YvGpocK-Iqg)
 
-## 01 / FL Studio MCP
+## Selected projects
+
+### 01 / FL Studio MCP
 
 A local [MCP server and MIDI bridge for FL Studio](https://github.com/borjamoskv/flstudio-mcp) for transport, mixer and pattern control. Those five orange pads on the cover plot its 5/16 Euclidean kick loop ([pattern notes](./docs/profile-design.md)).
 
@@ -20,15 +24,15 @@ A local [MCP server and MIDI bridge for FL Studio](https://github.com/borjamoskv
 
 [Download MIDI (104 BPM)](https://raw.githubusercontent.com/borjamoskv/borjamoskv/ddf552e5ddf89e44355c80329fcfc919a818b521/assets/five-in-sixteen.mid) · [Tool catalogue](https://github.com/borjamoskv/flstudio-mcp/blob/main/docs/tools.md)
 
-## 02 / Naroa Gutiérrez Gil
+### 02 / Naroa Gutiérrez Gil
 
 An online museum for Bilbao portrait artist Naroa Gutiérrez Gil in Basque, Spanish and English, featuring works such as [*Marilyn Rocks*](https://naroagutierrezgil.com/en/obra/marilyn-rocks/) on natural slate. Turn on sound and your browser synthesizes the soundtrack live.
 
 **[Enter the museum](https://naroagutierrezgil.com/en/)** · [Source code](https://github.com/borjamoskv/naroa.online)
 
-## 03 / BABYLON-60
+### 03 / BABYLON-60
 
-Single-use, target-bound authorization for AI agents that holds across restarts. In the recorded demo, one file write succeeds, a different target is rejected and a second write after restart is blocked. A public verification mirror checks manifest integrity and compiles the `AX0` proof in Lean.
+BABYLON-60 is a single-use permission system for AI agents: permission is tied to a specific target and stays used after a restart. In the recorded demo, one file write succeeds; a different target is rejected and a second write after restart is blocked. A public verification mirror checks manifest integrity and compiles the `AX0` proof in Lean.
 
 **[Inspect the demo](https://babylon60.com/en/demo/)** · [Verify in Lean](https://github.com/borjamoskv/babylon60-verification) · [Install locally](https://github.com/borjamoskv/babylon60-installer)
 
