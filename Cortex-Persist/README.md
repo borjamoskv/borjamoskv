@@ -2,7 +2,7 @@
 
 Los agentes LLM son inestables por termodinámica. **Agents.archi** es la infraestructura middleware, basada en memoria VSA-SDM (Vector Symbolic Architecture), diseñada para actuar como disyuntor (circuit breaker) y "caja negra" forense entre tus enjambres de IA y tu infraestructura crítica P0. 
 
-Traduce la generación estocástica (ruido) en validación determinista (hardware). Cero alucinaciones destructivas en producción. Cero pérdida de linaje de decisión.
+El proyecto busca validar acciones generadas por agentes y conservar un registro de sus decisiones. No garantiza la ausencia de errores, alucinaciones ni pérdida de trazabilidad; su comportamiento y límites deben evaluarse antes de usarlo en producción.
 
 `[ Inicializar Substrato ]` `[ Ver Benchmark VSA ]` `[ Protocolos de Auditoría ]`
 
@@ -20,9 +20,9 @@ Agents.archi es un middleware proxy en Python (con partes en C-Bindings/Rust y m
 - **Qué escupe:** Si pasa los asserts lógicos, ejecuta la acción. Si no, devuelve un error Hard Failure al sistema y bloquea el binario local.
 
 ## Impacto
-Reemplazo total del stack PostgreSQL/VectorDB arrojando una compresión de estado de 1000x y aceleración de recuperación 18x bajo el framework SANS-Agent v1.1. Historial certificado de control ininterrumpido sobre enjambres de extracción de capital (Ouroboros) ejecutando modificaciones masivas de AST en código de producción sin desvíos catastróficos ni corrupción de estado.
+Las cifras de compresión de estado de 1000× y recuperación 18× comunicadas para SANS-Agent v1.1 requieren metodología, condiciones de prueba y resultados reproducibles para evaluarse. No implican que el sistema sustituya PostgreSQL/VectorDB en todos los casos ni garantizan la ausencia de fallos o corrupción.
 
-Asegura la trazabilidad de tus agentes. Despliega el proxy Agents.archi y audita su razonamiento antes del desastre.
+El proyecto pretende facilitar la trazabilidad de las acciones de agentes. Evalúa el proxy en un entorno controlado y comprueba sus límites antes de desplegarlo.
 
 ---
 
@@ -33,14 +33,14 @@ Bajo el mandato de la Singularity Policy, el ecosistema Agents.archi ha evolucio
 ### 🛡️ Escudo de Identidad (Ω-1)
 Localizado en `/server/sovereign_proxy.py`. Actúa como un middleware de filtrado de exergía que:
 - **Ofusca Identidades:** Transforma IDs reales en identificadores efímeros vía HMAC-SHA256.
-- **Protege el 'Soul':** Evita la filtración de pesos del modelo y lógica privada, enviando únicamente pruebas de integridad a la red global.
+- **Alcance de la protección:** El diseño pretende limitar la exposición de pesos y lógica privada. Verifica los datos transmitidos y las garantías de privacidad antes de usarlo.
 
 ### 🏛️ Axioma de Escalamiento
 > **Los agentes no escalan por cantidad; escalan por diseño.**
 > La imaginación define el techo. La arquitectura define el alcance real.
 
 ### 🚀 Puente Cinético (Swarm Launcher)
-Conecta el `DomainDashboard` con el motor de ejecución. Al pulsar `DEPLOY_AGENT` en la interfaz, el sistema dispensa una instancia asíncrona de `cortex.agents.swarm_commander.py`, permitiendo ataques de extracción de capital vigilados y seguros.
+La documentación menciona ataques de extracción de capital; el alcance, la autorización y la seguridad de esta integración requieren revisión independiente.
 
 ## 🛠️ Instalación y Despliegue
 
